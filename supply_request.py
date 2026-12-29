@@ -257,3 +257,15 @@ class SupplyRequestLine(ModelSQL, ModelView):
         default = default.copy()
         default['move'] = None
         return super(SupplyRequestLine, cls).copy(lines, default=default)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.product:
+            parts.append(self.product.rec_name)
+        if self.quantity is not None:
+            parts.append(str(self.quantity))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('product.rec_name', *clause[1:])]
