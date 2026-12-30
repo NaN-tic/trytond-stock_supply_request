@@ -86,17 +86,13 @@ msgctxt "field:stock.supply_request.line,unit:"
 msgid "Unit"
 msgstr "Unitat"
 
-msgctxt "field:stock.supply_request.line,unit:"
-msgid "Unit"
-msgstr "Unitat"
-
 msgctxt "model:ir.action,name:act_supply_request"
 msgid "Supply Request"
 msgstr "Sol·licitud de proveïment"
 
 msgctxt "model:ir.action,name:act_supply_request_line"
 msgid "Supply Request Line"
-msgstr "Linia sol·licitud de proveïment"
+msgstr "Línia de la sol·licitud de proveïment"
 
 msgctxt "model:ir.message,text:msg_deletion_not_allowed"
 msgid ""
@@ -111,8 +107,8 @@ msgid ""
 "The Supply Request \"%(request)s\" must have at least one line in order to "
 "be confirmed."
 msgstr ""
-"La sol·licitud de proveïment \"%(request)s ha de tenir com a mínim una linia"
-" per ser confirmada."
+"Per confirmar la sol·licitud de proveïment \"%(request)s\", cal que tingui "
+"com a mínim una línia."
 
 msgctxt "model:ir.message,text:msg_missing_supply_request_sequence"
 msgid "The sequence for Supply Requests is missing in Stock Configuration."
@@ -150,7 +146,7 @@ msgstr "Sol·licitud de proveïment"
 
 msgctxt "model:stock.supply_request.line,name:"
 msgid "Supply Request Line"
-msgstr "Linia sol·licitud de proveïment"
+msgstr "Línia de la sol·licitud de proveïment"
 
 msgctxt "selection:stock.supply_request,state:"
 msgid "Confirmed"
@@ -178,7 +174,7 @@ msgstr "Pendent"
 
 msgctxt "view:stock.supply_request.line:"
 msgid "Supply Request Line"
-msgstr "Linia sol·licitud de proveïment"
+msgstr "Línia de la sol·licitud de proveïment"
 
 msgctxt "view:stock.supply_request:"
 msgid "Confirm"
@@ -191,3 +187,19 @@ msgstr "Sol·licitud de proveïment"
 msgctxt "view:stock.supply_request:"
 msgid "Supply Requests"
 msgstr "Sol·licituds de proveïment"
+
+msgctxt "model:ir.rule.group,name:rule_group_supply_request_line"
+msgid "User in companies"
+msgstr "Usuari de les empreses"
+
+msgctxt "model:stock.supply_request,string:"
+msgid "Stock Supply Request"
+msgstr "Sol·licitud de proveïment"
+
+msgctxt "model:stock.supply_request.line,string:"
+msgid "Stock Supply Request Line"
+msgstr "Línia de la sol·licitud de proveïment"
+
+msgctxt "selection:stock.supply_request.line,supply_state:"
+msgid "Cancelled"
+msgstr "Cancel·lat"
