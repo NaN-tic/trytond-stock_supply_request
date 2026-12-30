@@ -86,17 +86,13 @@ msgctxt "field:stock.supply_request.line,unit:"
 msgid "Unit"
 msgstr "Unidad"
 
-msgctxt "field:stock.supply_request.line,unit:"
-msgid "Unit"
-msgstr "Unidad"
-
 msgctxt "model:ir.action,name:act_supply_request"
 msgid "Supply Request"
 msgstr "Solicitud de abastecimiento"
 
 msgctxt "model:ir.action,name:act_supply_request_line"
 msgid "Supply Request Line"
-msgstr "Línea solicitud de abastecimiento"
+msgstr "Línea de la solicitud de abastecimiento"
 
 msgctxt "model:ir.message,text:msg_deletion_not_allowed"
 msgid ""
@@ -150,7 +146,7 @@ msgstr "Solicitud de abastecimiento"
 
 msgctxt "model:stock.supply_request.line,name:"
 msgid "Supply Request Line"
-msgstr "Línea solicitud de abastecimiento"
+msgstr "Línea de la solicitud de abastecimiento"
 
 msgctxt "selection:stock.supply_request,state:"
 msgid "Confirmed"
@@ -178,7 +174,7 @@ msgstr "Pendiente"
 
 msgctxt "view:stock.supply_request.line:"
 msgid "Supply Request Line"
-msgstr "Línea solicitud de abastecimiento"
+msgstr "Línea de la solicitud de abastecimiento"
 
 msgctxt "view:stock.supply_request:"
 msgid "Confirm"
@@ -191,3 +187,19 @@ msgstr "Solicitud de abastecimiento"
 msgctxt "view:stock.supply_request:"
 msgid "Supply Requests"
 msgstr "Solicitudes de abastecimiento"
+
+msgctxt "model:ir.rule.group,name:rule_group_supply_request_line"
+msgid "User in companies"
+msgstr "Usuario de las empresas"
+
+msgctxt "model:stock.supply_request,string:"
+msgid "Stock Supply Request"
+msgstr "Solicitud de abastecimiento"
+
+msgctxt "model:stock.supply_request.line,string:"
+msgid "Stock Supply Request Line"
+msgstr "Línea de la solicitud de abastecimiento"
+
+msgctxt "selection:stock.supply_request.line,supply_state:"
+msgid "Canceled"
+msgstr "Cancelado"
